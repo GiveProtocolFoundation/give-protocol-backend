@@ -160,12 +160,12 @@ const PartiesInfo: React.FC<{ donation: Donation }> = ({ donation }) => (
       <PartyField
         label="Donor ID"
         value={donation.donor_id}
-        href={`https://app.supabase.com/project/etqbojasfmpieigeefdj/editor/table/profiles/row/${donation.donor_id}`}
+        href={`https://app.supabase.com/project/lhbyfidtlhojnrewpstp/editor/table/profiles/row/${donation.donor_id}`}
       />
       <PartyField
         label="Charity"
         value={donation.charity?.charity_details?.name || "Unknown Charity"}
-        href={`https://app.supabase.com/project/etqbojasfmpieigeefdj/editor/table/charity_details/row/${donation.charity_id}`}
+        href={`https://app.supabase.com/project/lhbyfidtlhojnrewpstp/editor/table/charity_details/row/${donation.charity_id}`}
         valueClassName="font-medium"
       />
     </div>
