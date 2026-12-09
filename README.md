@@ -1,4 +1,23 @@
-# Give Protocol Backend
+# Give Protocol Backend (archived)
+
+> **This repository is archived and holds no live code.** Do not add migrations here.
+>
+> The Supabase backend (database migrations, RLS policies, Edge Functions) lives in
+> [give-protocol-webapp](https://github.com/GiveProtocolFoundation/give-protocol-webapp)
+> under `supabase/`. None of the migrations below are recorded in the production
+> project (`lhbyfidtlhojnrewpstp`, created June 2026 in the EU region). Objects they
+> created that still exist in production were captured in webapp migration
+> `20261209030000_capture_untracked_prod_schema.sql`. The legacy sign-up trigger
+> `on_auth_user_created` / `handle_new_user()` defined here accepted `type = 'admin'`
+> from sign-up metadata and was dropped from production on 2026-12-08
+> (webapp `20261209021631`).
+>
+> The admin pages in `src/pages/admin/` cannot build from this repository and are
+> superseded by `src/pages/admin/` in the webapp. Kept for history only.
+
+---
+
+*Original README follows.*
 
 Backend infrastructure for Give Protocol, a Delaware-based 501(c)(3) nonprofit building transparent charitable giving on blockchain. This repository is the single source of truth for the PostgreSQL database schema, including all tables, migrations, Row-Level Security (RLS) policies, triggers, and indexes. It also provides a React-based admin dashboard for platform management.
 

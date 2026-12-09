@@ -1,7 +1,7 @@
 {
   "name": "give-protocol-backend",
   "version": "1.0.0",
-  "description": "Private backend infrastructure for Duration Give Protocol - Database, Admin, and API functions",
+  "description": "ARCHIVED. Superseded by give-protocol-webapp/supabase.",
   "main": "index.js",
   "scripts": {
     "dev": "supabase start",
@@ -28,7 +28,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/civicmastery/Duration-Backend-Private.git"
+    "url": "https://github.com/GiveProtocolFoundation/give-protocol-backend.git"
   },
   "private": true
 }
