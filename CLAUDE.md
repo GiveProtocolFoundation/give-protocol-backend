@@ -1,5 +1,7 @@
 # CLAUDE.md - Give Protocol Backend
 
+**ARCHIVED.** Do not make changes here. Schema changes, RLS policies and Edge Functions belong in `give-protocol-webapp/supabase/`. See README.md.
+
 Give Protocol Backend - Private backend infrastructure for Duration Give Protocol, including Supabase database, admin functions, and API services. Part of the Give Protocol distributed repository architecture.
 
 ## Repository Structure
